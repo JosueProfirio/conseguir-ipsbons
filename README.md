@@ -158,7 +158,7 @@ Não inclui: os programas instalados (Rune, WARP, Windscribe, Lantern), o perfil
 
 ## Reinstalar depois de formatar (passo a passo)
 
-1. Instale o **Python 3** e clone o repositório (ele é privado; autentique com `gh auth login` e `gh repo clone JosueProfirio/conseguir-ipsbons`) — ou baixe o `.zip` do GitHub.
+1. Instale o **Python 3** e clone o repositório (público: `git clone https://github.com/JosueProfirio/conseguir-ipsbons.git`) — ou baixe o `.zip` do GitHub.
 2. Instale o **OpenCode Infinite (Rune)**: instalador `OpenCode-Infinite-Desktop.exe` nas releases do projeto (`https://gitlab.com/jekooo/opencode-infinite/-/releases`; se o GitLab limitar o IP, tente de novo). O app instala em `%LOCALAPPDATA%\Programs\OpenCode Infinite Rune`.
 3. Instale as rotas (UAC vai aparecer):
    - **Cloudflare WARP**: `winget install -e --id Cloudflare.Warp --accept-package-agreements --accept-source-agreements`

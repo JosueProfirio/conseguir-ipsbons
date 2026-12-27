@@ -15,7 +15,7 @@ CONTEXTO TÉCNICO
 - O bucket diário zera às 00:00 UTC (21:00 UTC-3).
 
 PASSO 1 — RECONHECER O AMBIENTE
-- Confirme que a pasta atual é o repositório (scripts/, config/infinite.json, PROMPT-RESTORE.md). Se não estiver, peça o caminho ou clone com `gh repo clone JosueProfirio/conseguir-ipsbons` (repositório privado; se `gh auth status` falhar, peça ao usuário para autenticar).
+- Confirme que a pasta atual é o repositório (scripts/, config/infinite.json, PROMPT-RESTORE.md). Se não estiver, peça o caminho ou clone com `git clone https://github.com/JosueProfirio/conseguir-ipsbons.git` (repositório público; não precisa de login).
 - Confirme PowerShell e Python 3 (`python --version`). Confirme git/gh se disponíveis.
 - Verifique o que já está instalado:
   - Rune: %LOCALAPPDATA%\Programs\OpenCode Infinite Rune\opencode-desktop.exe
