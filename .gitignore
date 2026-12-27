@@ -1,0 +1,14 @@
+# backups completos (contêm chats e credenciais) ficam fora do git
+rune-backup/
+*.zip
+*.bak
+*.bak-*
+*.pre-restore-*
+infinite-tokens.json
+*opencode.db*
+*opencode.sqlite*
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

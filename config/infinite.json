@@ -1,0 +1,22 @@
+{
+  "mode": "AUTO",
+  "proxy": "204.199.201.133:999",
+  "socksCurrent": "socks5://46.175.184.20:1080",
+  "custom": "188.125.173.146:80\n177.234.217.84:999\n45.198.10.82:8080\n157.100.12.142:999\n204.199.201.133:999\n45.190.78.179:999\n181.119.190.196:999\n157.15.145.254:1111\n102.244.78.61:8085\n181.224.205.42:999\n43.156.236.238:80\n170.81.131.70:3128",
+  "auto": true,
+  "country": "",
+  "fast": false,
+  "attempts": 15,
+  "rotateUrl": "",
+  "vpnLocations": "",
+  "socks": "socks5://176.35.25.216:1080\nsocks5://192.169.140.98:45739\nsocks5://101.36.104.46:10808\nsocks5://46.175.184.20:1080\nsocks5://128.199.202.122:1080",
+  "burned": [],
+  "burnedAt": 0.0,
+  "warpEngine": "auto",
+  "autoRoute": true,
+  "warpStable": false,
+  "failClosed": false,
+  "chainProxiesViaWarp": false,
+  "rotateForever": false,
+  "autoResumeGoal": false
+}
